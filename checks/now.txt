@@ -1,6 +1,11 @@
 # name script args...
-safari-1 safari.mjs purr five
-safari-2 safari.mjs the-rest teapots
-safari-3 safari.mjs leftovers bigbye
-safari-4 safari.mjs saywhen unclaimed
-where-purr ../windows/where.mjs chrome purr
+ff-purr pages.mjs firefox purr
+hasty-purr hasty.mjs purr
+stuck-purr stuck.mjs purr
+hz-purr hz.mjs purr
+cold-new1 ../windows/cold.mjs new 0 purrnew
+cold-new2 ../windows/cold.mjs new 0 purrnew
+cold-old1 ../windows/cold.mjs new 0 purrold
+cold-old2 ../windows/cold.mjs new 0 purrold
+early-purr early.mjs purr
+safari-purr safari.mjs purr purrold

@@ -1,2 +1,8 @@
 # name script browser games...
-where-purr where.mjs chrome purr
+w-purr win.mjs chrome purr
+e-purr win.mjs edge purr
+f-purr win.mjs firefox purr
+cold-new1 cold.mjs new 0 purrnew
+cold-new2 cold.mjs new 0 purrnew
+cold-new3 cold.mjs new 0 purrnew
+cold-old1 cold.mjs new 0 purrold
