@@ -1,0 +1,22 @@
+# PURR, the new start: picture, sound, home screen, sideways
+stop
+open /purr/
+wait 15
+shot purr-early
+wait 30
+shot purr-title
+tap 308 728
+wait 6
+shot purr-1
+home
+wait 4
+front
+wait 4
+tap 200 300
+wait 5
+shot purr-again
+turn left
+wait 5
+shot purr-wide
+turn up
+stop

@@ -1,0 +1,7 @@
+# PURR, the new start: how long until the picture is there?
+stop
+open /purrnew/
+wait 50
+shot purrnew-1
+wait 4
+stop

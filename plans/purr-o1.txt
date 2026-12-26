@@ -1,0 +1,7 @@
+# PURR, as it is online: how long until the picture is there?
+stop
+open /purrold/
+wait 50
+shot purrold-1
+wait 4
+stop

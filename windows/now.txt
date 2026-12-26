@@ -2,7 +2,8 @@
 w-purr win.mjs chrome purr
 e-purr win.mjs edge purr
 f-purr win.mjs firefox purr
-cold-purr1 cold.mjs new 0 purr
-cold-purr2 cold.mjs new 0 purr
-public-1 win.mjs chrome five the-rest
-public-2 win.mjs chrome teapots leftovers
+cold-new1 cold.mjs new 0 purrnew
+cold-new2 cold.mjs new 0 purrnew
+cold-old1 cold.mjs new 0 purrold
+cold-old2 cold.mjs new 0 purrold
+public-3 win.mjs chrome bigbye
