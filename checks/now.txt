@@ -1,6 +1,6 @@
 # name script args...
-firefox-1 pages.mjs firefox the-rest five teapots
-firefox-2 pages.mjs firefox saywhen leftovers unclaimed
-firefox-3 pages.mjs firefox purr bigbye
-chrome-1 pages.mjs chrome the-rest five teapots purr
-chrome-2 pages.mjs chrome saywhen leftovers unclaimed bigbye
+hasty-1 hasty.mjs the-rest five
+hasty-2 hasty.mjs teapots saywhen
+hasty-3 hasty.mjs leftovers unclaimed
+hasty-4 hasty.mjs purr bigbye
+chrome-unclaimed pages.mjs chrome unclaimed

@@ -2,7 +2,7 @@ name: phone
 on:
   push:
     branches: [main]
-    paths: ['plans/**', 'pages/**', 'hand/**', '*.mjs', '*.html', '*.json', 'run.sh', '.github/workflows/phone.yml']
+    paths: ['plans/*.txt']
   workflow_dispatch:
 permissions:
   contents: write
