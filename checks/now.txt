@@ -1,15 +1,6 @@
 # name script args...
-ff-purr pages.mjs firefox purr
-hasty-purr hasty.mjs purr
-stuck-purr stuck.mjs purr
-hz-purr hz.mjs purr
-cold-new ../windows/cold.mjs new 0 purrnew
-cold-old ../windows/cold.mjs new 0 purrold
-early-purr early.mjs purr
-early-five early.mjs five
-early-rest early.mjs the-rest
-early-teapots early.mjs teapots
-early-left early.mjs leftovers
-early-bye early.mjs bigbye
-early-saywhen early.mjs saywhen
-early-unclaimed early.mjs unclaimed
+safari-1 safari.mjs purr five
+safari-2 safari.mjs the-rest teapots
+safari-3 safari.mjs leftovers bigbye
+safari-4 safari.mjs saywhen unclaimed
+where-purr ../windows/where.mjs chrome purr

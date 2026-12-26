@@ -1,9 +1,2 @@
 # name script browser games...
-w-purr win.mjs chrome purr
-e-purr win.mjs edge purr
-f-purr win.mjs firefox purr
-cold-new1 cold.mjs new 0 purrnew
-cold-new2 cold.mjs new 0 purrnew
-cold-old1 cold.mjs new 0 purrold
-cold-old2 cold.mjs new 0 purrold
-public-3 win.mjs chrome bigbye
+where-purr where.mjs chrome purr
