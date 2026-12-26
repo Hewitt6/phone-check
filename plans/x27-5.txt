@@ -1,0 +1,34 @@
+# iOS 27: SAY WHEN, then DARWIN'S TEAPOTS (a page with nothing on it first, the first start of Safari is slow)
+stop
+open /stage/
+ready /stage/ 120
+shot n-stage
+open /saywhen/
+ready /saywhen/ 90
+wait 3
+shot n-say-title
+tap 200 640
+wait 5
+shot n-say-1
+home
+wait 4
+front
+wait 4
+tap 200 640
+wait 4
+shot n-say-again
+open /teapots/
+ready /teapots/ 90
+wait 3
+shot n-tea-title
+tap 200 392
+wait 6
+shot n-tea-1
+home
+wait 4
+front
+wait 4
+tap 200 392
+wait 4
+shot n-tea-again
+stop
