@@ -23,3 +23,14 @@ tap 200 392
 wait 4
 shot teapots-three-tapped
 stop
+open /teapots/?four
+ready /teapots/ 60
+wait 2
+tap 200 392
+wait 4
+turn left
+wait 5
+shot teapots-wide
+turn up
+wait 3
+stop
