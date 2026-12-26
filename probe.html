@@ -1,6 +1,6 @@
 <script>(()=>{const q=[],T0=performance.now(),say=(k,o)=>{q.push(((performance.now()-T0)/1000).toFixed(2)+' '+k+' '+(typeof o==='string'?o:JSON.stringify(o)))};window.__say=say;
 setInterval(()=>{if(q.length){const b=q.splice(0).join('\n');navigator.sendBeacon('/page?name='+encodeURIComponent(location.pathname),b)}},400);
-addEventListener('error',e=>say('ERROR',(e.message||'')+' '+(e.filename||'')+':'+(e.lineno||'')));addEventListener('unhandledrejection',e=>say('REJECTED',String(e.reason&&e.reason.stack||e.reason).slice(0,300)));
+addEventListener('error',e=>say('ERROR',(e.message||'')+' '+(e.filename||'')+':'+(e.lineno||'')+' '+String(e.error&&e.error.stack||'').replace(/https?:\/\/[^/]+/g,'').replace(/\s+/g,' ').slice(0,300)));addEventListener('unhandledrejection',e=>say('REJECTED',String(e.reason&&e.reason.stack||e.reason).slice(0,300)));
 for(const k of ['error','warn']){const o=console[k].bind(console);console[k]=(...a)=>{say('console.'+k,a.map(String).join(' ').slice(0,300));o(...a)}}
 const R=window.AudioContext,cs=window.__cs=[],con=AudioNode.prototype.connect;
 AudioNode.prototype.connect=function(d,...r){if(d instanceof AudioDestinationNode&&d.context instanceof R){const c=d.context;if(!c.z_){const a=c.createAnalyser();a.fftSize=2048;const z=c.createGain();z.gain.value=0;con.call(a,z);con.call(z,d);c.z_=a}con.call(this,c.z_,...r);return d}return con.call(this,d,...r)};

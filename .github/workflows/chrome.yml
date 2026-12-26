@@ -19,7 +19,7 @@ jobs:
         run: echo "jobs=$(grep -v '^#' checks/now.txt | grep . | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
   check:
     needs: list
-    runs-on: macos-26
+    runs-on: ${{ startsWith(matrix.job, 'x27-') && 'xcode-27' || 'macos-26' }} # x27-...: macOS 27
     timeout-minutes: 12
     strategy:
       fail-fast: false

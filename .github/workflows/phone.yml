@@ -20,7 +20,7 @@ jobs:
         run: echo "plans=$(cd plans && ls *.txt | sed 's/\.txt$//' | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
   phone:
     needs: list
-    runs-on: macos-26
+    runs-on: ${{ startsWith(matrix.plan, 'x27-') && 'xcode-27' || 'macos-26' }} # x27-...: iOS 27
     timeout-minutes: 40
     strategy:
       fail-fast: false

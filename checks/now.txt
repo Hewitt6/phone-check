@@ -1,11 +1,5 @@
-# name script args...
-ff-purr pages.mjs firefox purr
-hasty-purr hasty.mjs purr
-stuck-purr stuck.mjs purr
-hz-purr hz.mjs purr
-cold-new1 ../windows/cold.mjs new 0 purrnew
-cold-new2 ../windows/cold.mjs new 0 purrnew
-cold-old1 ../windows/cold.mjs new 0 purrold
-cold-old2 ../windows/cold.mjs new 0 purrold
-early-purr early.mjs purr
-safari-purr safari.mjs purr purrold
+# name script args...   (names that begin with x27- run on macOS 27)
+pattern-26 pattern.mjs
+x27-pattern pattern.mjs
+safari-a safari.mjs leftovers saywhen
+x27-safari-a safari.mjs leftovers saywhen
