@@ -1,13 +1,4 @@
 # name script args...
-ff-1 pages.mjs firefox five the-rest teapots
-ff-2 pages.mjs firefox leftovers purr bigbye
-ch-1 pages.mjs chrome five the-rest teapots
-ch-2 pages.mjs chrome leftovers purr bigbye
-hasty-1 hasty.mjs five the-rest teapots
-hasty-2 hasty.mjs leftovers purr bigbye
-strict-1 strict.mjs five-slide five-tap five-mouse
-strict-2 strict.mjs left-slide left-tap left-mouse
-stuck-1 stuck.mjs five teapots the-rest
-stuck-2 stuck.mjs leftovers purr bigbye
-hz-1 hz.mjs five the-rest teapots
-hz-2 hz.mjs leftovers purr bigbye
+where-purr ../windows/where.mjs chrome purr
+where-tea ../windows/where.mjs chrome teapots
+where-five ../windows/where.mjs chrome five
