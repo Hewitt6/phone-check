@@ -1,0 +1,37 @@
+chrome Chrome/159.0.8154.59
+== purr ready after 17 s
+   /purr/ 18.15 state {"fps":16,"worst":467,"size":"960 540 1","sound":"running 0.0 s silent"}
+   /purr/ 20.10 state {"fps":26,"worst":83,"size":"960 540 1","sound":"running 2.0 s -27 dB"}
+   /purr/ 22.09 state {"fps":23,"worst":133,"size":"960 540 1","sound":"running 3.9 s -39 dB"}
+   /purr/ 24.10 state {"fps":26,"worst":83,"size":"960 540 1","sound":"running 5.9 s -28 dB"}
+   /purr/ 26.20 state {"fps":11,"worst":1100,"size":"960 540 1","sound":"running 8.0 s silent"}
+   /purr/ 28.10 state {"fps":24,"worst":317,"size":"960 540 1","sound":"running 9.8 s silent"}
+   /purr/ 30.09 state {"fps":25,"worst":350,"size":"960 540 1","sound":"running 11.8 s silent"}
+   errors: 0 
+== leftovers ready after 12 s
+   /leftovers/ 10.02 state {"fps":29,"worst":67,"size":"960 540 1","sound":"suspended 0.0 s silent"}
+   /leftovers/ 12.02 state {"fps":32,"worst":67,"size":"960 540 1","sound":"suspended 0.0 s silent"}
+   /leftovers/ 12.24 sound state is now running
+   /leftovers/ 14.02 state {"fps":27,"worst":67,"size":"960 540 1","sound":"running 1.8 s -25 dB"}
+   /leftovers/ 16.01 state {"fps":25,"worst":83,"size":"960 540 1","sound":"running 3.8 s -28 dB"}
+   /leftovers/ 18.01 state {"fps":25,"worst":67,"size":"960 540 1","sound":"running 5.8 s -28 dB"}
+   /leftovers/ 20.01 state {"fps":26,"worst":67,"size":"960 540 1","sound":"running 7.8 s -28 dB"}
+   errors: 0 
+== saywhen ready after 5 s
+   /saywhen/ 6.21 state {"fps":21,"worst":233,"size":"960 540 1","sound":"running 0.0 s -40 dB"}
+   /saywhen/ 6.21 sound state is now running
+   /saywhen/ 8.02 state {"fps":22,"worst":83,"size":"960 540 1","sound":"running 1.9 s -3 dB"}
+   /saywhen/ 10.02 state {"fps":22,"worst":117,"size":"960 540 1","sound":"running 3.9 s -6 dB"}
+   /saywhen/ 12.01 state {"fps":22,"worst":133,"size":"960 540 1","sound":"running 5.8 s -4 dB"}
+   /saywhen/ 14.05 state {"fps":23,"worst":100,"size":"960 540 1","sound":"running 7.9 s -28 dB"}
+   /saywhen/ 16.01 state {"fps":27,"worst":67,"size":"960 540 1","sound":"running 9.8 s -4 dB"}
+   errors: 0 
+== five ready after 14 s
+   /five/ 12.01 state {"fps":38,"worst":83,"size":"960 540 1","sound":"none yet"}
+   /five/ 14.16 state {"fps":31,"worst":100,"size":"960 540 1","sound":"running 0.1 s -23 dB"}
+   /five/ 14.16 sound state is now running
+   /five/ 16.01 state {"fps":24,"worst":167,"size":"960 540 1","sound":"running 1.9 s -7 dB"}
+   /five/ 18.00 state {"fps":29,"worst":67,"size":"960 540 1","sound":"running 3.9 s -3 dB"}
+   /five/ 20.00 state {"fps":29,"worst":217,"size":"960 540 1","sound":"running 5.9 s -3 dB"}
+   /five/ 22.05 state {"fps":23,"worst":83,"size":"960 540 1","sound":"running 8.0 s -11 dB"}
+   errors: 0 

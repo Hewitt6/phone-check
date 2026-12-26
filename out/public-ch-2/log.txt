@@ -1,0 +1,37 @@
+chrome Chrome/159.0.8154.59
+== the-rest ready after 13 s
+   /the-rest/ 13.71 sound state is now running
+   /the-rest/ 14.08 state {"fps":9,"worst":667,"size":"960 540 1","sound":"running 0.5 s silent"}
+   /the-rest/ 16.11 state {"fps":19,"worst":367,"size":"960 540 1","sound":"running 2.5 s -53 dB"}
+   /the-rest/ 18.03 state {"fps":21,"worst":133,"size":"960 540 1","sound":"running 4.4 s -14 dB"}
+   /the-rest/ 20.02 state {"fps":30,"worst":67,"size":"960 540 1","sound":"running 6.4 s -12 dB"}
+   /the-rest/ 22.04 state {"fps":25,"worst":83,"size":"960 540 1","sound":"running 8.4 s -18 dB"}
+   /the-rest/ 24.02 state {"fps":26,"worst":83,"size":"960 540 1","sound":"running 10.4 s -12 dB"}
+   errors: 0 
+== teapots ready after 12 s
+   /teapots/ 14.02 state {"fps":26,"worst":67,"size":"960 540 1","sound":"running 1.7 s -29 dB"}
+   /teapots/ 16.04 state {"fps":25,"worst":67,"size":"960 540 1","sound":"running 3.7 s -30 dB"}
+   /teapots/ 20.63 state {"fps":6,"worst":4100,"size":"960 540 1","sound":"running 8.3 s -34 dB"}
+   /teapots/ 22.01 state {"fps":9,"worst":633,"size":"960 540 1","sound":"running 9.7 s -6 dB"}
+   /teapots/ 24.03 state {"fps":23,"worst":133,"size":"960 540 1","sound":"running 11.7 s -16 dB"}
+   /teapots/ 26.04 state {"fps":27,"worst":67,"size":"960 540 1","sound":"running 13.7 s -36 dB"}
+   /teapots/ 28.01 state {"fps":24,"worst":100,"size":"960 540 1","sound":"running 15.7 s -32 dB"}
+   errors: 0 
+== bigbye ready after 12 s
+   /bigbye/ 11.98 sound state is now running
+   /bigbye/ 12.00 state {"fps":21,"worst":83,"size":"960 540 1","sound":"running 0.1 s -41 dB"}
+   /bigbye/ 14.02 state {"fps":22,"worst":67,"size":"960 540 1","sound":"running 2.1 s -21 dB"}
+   /bigbye/ 16.04 state {"fps":23,"worst":83,"size":"960 540 1","sound":"running 4.1 s -5 dB"}
+   /bigbye/ 18.02 state {"fps":22,"worst":67,"size":"960 540 1","sound":"running 6.1 s -9 dB"}
+   /bigbye/ 20.06 state {"fps":22,"worst":133,"size":"960 540 1","sound":"running 8.1 s -22 dB"}
+   /bigbye/ 22.03 state {"fps":20,"worst":67,"size":"960 540 1","sound":"running 10.1 s -10 dB"}
+   errors: 0 
+== unclaimed ready after 17 s
+   /unclaimed/ 22.03 state {"fps":18,"worst":300,"size":"960 540 1","sound":"running 2.6 s -11 dB"}
+   /unclaimed/ 24.00 state {"fps":23,"worst":67,"size":"960 540 1","sound":"running 4.5 s -8 dB"}
+   /unclaimed/ 26.01 state {"fps":23,"worst":117,"size":"960 540 1","sound":"running 6.5 s -23 dB"}
+   /unclaimed/ 28.01 state {"fps":23,"worst":83,"size":"960 540 1","sound":"running 8.5 s -13 dB"}
+   /unclaimed/ 30.05 state {"fps":21,"worst":233,"size":"960 540 1","sound":"running 10.5 s -39 dB"}
+   /unclaimed/ 32.05 state {"fps":25,"worst":83,"size":"960 540 1","sound":"running 12.5 s -28 dB"}
+   /unclaimed/ 34.02 state {"fps":24,"worst":133,"size":"960 540 1","sound":"running 14.5 s -19 dB"}
+   errors: 0 

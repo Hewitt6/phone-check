@@ -1,0 +1,28 @@
+firefox firefox/162.0
+== purr ready after 24 s
+   /purr/ 24.48 sound state is now running
+   /purr/ 24.97 state {"fps":53,"worst":133,"size":"960 540 1","sound":"running 0.5 s -44 dB"}
+   /purr/ 26.97 state {"fps":47,"worst":133,"size":"960 540 1","sound":"running 2.5 s -37 dB"}
+   /purr/ 28.97 state {"fps":57,"worst":67,"size":"960 540 1","sound":"running 4.5 s -30 dB"}
+   /purr/ 30.97 state {"fps":58,"worst":36,"size":"960 540 1","sound":"running 6.5 s -66 dB"}
+   /purr/ 32.97 state {"fps":60,"worst":19,"size":"960 540 1","sound":"running 8.5 s -210 dB"}
+   /purr/ 34.97 state {"fps":60,"worst":19,"size":"960 540 1","sound":"running 10.5 s -355 dB"}
+   errors: 0 
+== leftovers ready after 10 s
+   /leftovers/ 8.84 state {"fps":60,"worst":20,"size":"960 540 1","sound":"suspended 0.0 s silent"}
+   /leftovers/ 10.29 sound state is now running
+   /leftovers/ 10.84 state {"fps":57,"worst":34,"size":"960 540 1","sound":"running 0.6 s -35 dB"}
+   /leftovers/ 12.84 state {"fps":57,"worst":50,"size":"960 540 1","sound":"running 2.6 s -28 dB"}
+   /leftovers/ 14.84 state {"fps":60,"worst":19,"size":"960 540 1","sound":"running 4.6 s -26 dB"}
+   /leftovers/ 16.84 state {"fps":60,"worst":19,"size":"960 540 1","sound":"running 6.6 s -28 dB"}
+   /leftovers/ 18.84 state {"fps":60,"worst":25,"size":"960 540 1","sound":"running 8.6 s -28 dB"}
+   errors: 0 
+== saywhen ready after 7 s
+   /saywhen/ 6.00 state {"fps":60,"worst":18,"size":"960 540 1","sound":"none yet"}
+   /saywhen/ 7.36 sound state is now running
+   /saywhen/ 8.00 state {"fps":60,"worst":21,"size":"960 540 1","sound":"running 0.6 s -19 dB"}
+   /saywhen/ 10.00 state {"fps":60,"worst":19,"size":"960 540 1","sound":"running 2.6 s -11 dB"}
+   /saywhen/ 12.00 state {"fps":59,"worst":38,"size":"960 540 1","sound":"running 4.6 s -7 dB"}
+   /saywhen/ 14.00 state {"fps":60,"worst":18,"size":"960 540 1","sound":"running 6.6 s -23 dB"}
+   /saywhen/ 16.00 state {"fps":60,"worst":18,"size":"960 540 1","sound":"running 8.6 s -5 dB"}
+   errors: 0 
