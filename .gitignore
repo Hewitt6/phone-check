@@ -1,0 +1,6 @@
+_pages/
+_build/
+_run/
+out/
+.DS_Store
+xcuserdata/

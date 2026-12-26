@@ -1,0 +1,40 @@
+# FIVE MORE MINUTES: a tap on the title begins with sound; a slide begins too, but phones refuse the sound then, so the loudspeaker must ask
+stop
+open /five/
+ready /five/ 90
+wait 3
+shot five-title
+tap 200 450
+wait 3
+shot five-tapped
+drag 200 480 200 690 400
+wait 2
+shot five-pull1
+drag 200 480 200 690 400
+wait 4
+shot five-pull2
+home
+wait 4
+front
+wait 4
+shot five-back
+tap 200 300
+wait 4
+shot five-again
+stop
+open /five/
+ready /five/ 60
+wait 3
+drag 200 420 200 690 400
+wait 3
+shot five-slide
+wait 3
+shot five-ask
+tap 340 100
+wait 3
+shot five-asked
+turn left
+wait 4
+shot five-wide
+turn up
+stop

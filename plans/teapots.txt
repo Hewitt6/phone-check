@@ -1,0 +1,25 @@
+# DARWIN'S TEAPOTS
+stop
+open /teapots/
+ready /teapots/ 90
+wait 3
+shot tea-title
+tap 200 392
+wait 6
+shot tea-1
+tap 200 392
+wait 5
+shot tea-2
+home
+wait 4
+front
+wait 4
+shot tea-back
+tap 200 392
+wait 4
+shot tea-again
+turn left
+wait 4
+shot tea-wide
+turn up
+stop

@@ -1,0 +1,29 @@
+# THE REST: first tap, the night runs, leave Safari and come back, turn the phone
+stop
+open /the-rest/
+ready /the-rest/ 90
+wait 3
+shot rest-title
+tap 200 430
+wait 7
+shot rest-1
+tap 200 430
+wait 1
+tap 200 430
+wait 3
+shot rest-2
+home
+wait 4
+front
+wait 4
+shot rest-back
+tap 200 430
+wait 4
+shot rest-again
+turn left
+wait 4
+shot rest-wide
+turn up
+wait 3
+shot rest-up
+stop

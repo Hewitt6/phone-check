@@ -1,0 +1,52 @@
+name: phone
+on:
+  push:
+    branches: [main]
+    paths: ['plans/**', 'pages/**', 'hand/**', '*.mjs', '*.html', '*.json', 'run.sh', '.github/workflows/phone.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: phone
+  cancel-in-progress: true
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      plans: ${{ steps.p.outputs.plans }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "plans=$(cd plans && ls *.txt | sed 's/\.txt$//' | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+  phone:
+    needs: list
+    runs-on: macos-26
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        plan: ${{ fromJSON(needs.list.outputs.plans) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./run.sh "${{ matrix.plan }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: out-${{ matrix.plan }}
+          path: out
+          retention-days: 7
+  give-back:
+    needs: phone
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: out-*
+          path: out
+          merge-multiple: true
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p out; echo "$GITHUB_SHA" > out/of.txt
+          git checkout -q --orphan results && git rm -rq --cached . && git add -f out && git commit -qm "results of ${GITHUB_SHA::7}" && git push -qf origin results

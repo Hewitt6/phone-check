@@ -1,0 +1,27 @@
+# BIG BYE-BYE
+stop
+open /bigbye/
+ready /bigbye/ 90
+wait 3
+shot bye-title
+tap 200 430
+wait 5
+tap 200 430
+wait 4
+shot bye-1
+tap 200 430
+wait 4
+shot bye-2
+home
+wait 4
+front
+wait 4
+shot bye-back
+tap 200 430
+wait 4
+shot bye-again
+turn left
+wait 4
+shot bye-wide
+turn up
+stop

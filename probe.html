@@ -1,0 +1,13 @@
+<script>(()=>{const q=[],T0=performance.now(),say=(k,o)=>{q.push(((performance.now()-T0)/1000).toFixed(2)+' '+k+' '+(typeof o==='string'?o:JSON.stringify(o)))};window.__say=say;
+setInterval(()=>{if(q.length){const b=q.splice(0).join('\n');navigator.sendBeacon('/page?name='+encodeURIComponent(location.pathname),b)}},400);
+addEventListener('error',e=>say('ERROR',(e.message||'')+' '+(e.filename||'')+':'+(e.lineno||'')));addEventListener('unhandledrejection',e=>say('REJECTED',String(e.reason&&e.reason.stack||e.reason).slice(0,300)));
+for(const k of ['error','warn']){const o=console[k].bind(console);console[k]=(...a)=>{say('console.'+k,a.map(String).join(' ').slice(0,300));o(...a)}}
+const R=window.AudioContext,cs=window.__cs=[],con=AudioNode.prototype.connect;
+AudioNode.prototype.connect=function(d,...r){if(d instanceof AudioDestinationNode&&d.context instanceof R){const c=d.context;if(!c.z_){const a=c.createAnalyser();a.fftSize=2048;const z=c.createGain();z.gain.value=0;con.call(a,z);con.call(z,d);c.z_=a}con.call(this,c.z_,...r);return d}return con.call(this,d,...r)};
+const ev=()=>window.event?window.event.type+(window.event.pointerType?'/'+window.event.pointerType:''):'nothing';
+class AC extends R{constructor(o){super(o);cs.push(this);say('sound','made in '+ev()+' -> '+this.state);this.addEventListener('statechange',()=>say('sound','state is now '+this.state))}
+resume(){const w=ev(),n=this.n_=(this.n_||0)+1;if(n<=14)say('sound','resume asked in '+w+' (state '+this.state+')');const p=super.resume();p.then(()=>{if(n<=14)say('sound','the resume of '+w+' was granted')},e=>say('sound','the resume of '+w+' was refused: '+e));return p}}
+window.AudioContext=window.webkitAudioContext=AC;
+for(const k of ['pointerdown','pointerup','pointercancel','touchend','click'])addEventListener(k,e=>{const c=e.changedTouches&&e.changedTouches[0]||e;say(k,[Math.round(c.clientX||0),Math.round(c.clientY||0)].join(' '))},{capture:true,passive:true});
+let f=0,l=0,worst=0;const loop=t=>{if(l)worst=Math.max(worst,t-l);l=t;f++;requestAnimationFrame(loop)};requestAnimationFrame(loop);
+setInterval(()=>{const pk=cs.map(c=>{if(!c.z_)return c.state+' (nothing connected)';const b=new Float32Array(2048);c.z_.getFloatTimeDomainData(b);let m=0;for(const x of b)m=Math.max(m,Math.abs(x));return c.state+' '+c.currentTime.toFixed(1)+' s '+(m>0?(20*Math.log10(m)).toFixed(0)+' dB':'silent')});say('state',{fps:Math.round(f/2),worst:Math.round(worst),size:[innerWidth,innerHeight,devicePixelRatio].join(' '),sound:pk.join(' / ')||'none yet'});f=0;worst=0},2000)})()</script>
