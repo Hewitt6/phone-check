@@ -1,0 +1,25 @@
+chrome Chrome/159.0.8154.59 angle d3d11
+== purr runs after 15 s
+   ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)
+   programs 38 | do not build: 0 
+   waited for a shader (ms): - | pictures that took more than 0.7 s [at second, ms]: [[5,3074],[14,2761],[19,1696],[21,829],[21,754],[40,1698],[43,900],[45,834],[57,1659]] | pictures 263 in 59 s
+   text: click or space bar to go on
+   errors: 2 warn THREE.WebGLProgram: Program Info Log: (104,12-121): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value ;; warn THREE.WebGLProgram: Program Info Log: (75,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+== leftovers runs after 13 s
+   ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)
+   programs 16 | do not build: 0 
+   waited for a shader (ms): - | pictures that took more than 0.7 s [at second, ms]: [[1,841],[3,1059],[3,754]] | pictures 450 in 55 s
+   text: You are five. Your parents think you can’t read. At night, take letters away. In the morning they believe what is left. 
+   errors: 0 
+== saywhen runs after 11 s
+   
+   programs 0 | do not build: 0 
+   waited for a shader (ms): - | pictures that took more than 0.7 s [at second, ms]: [] | pictures 1150 in 21 s
+   text: Say when it’s a BOWL I wrote mine down before you came. The moment you need both hands. YOU 1.2× as wide as tall ME 1.8×
+   errors: 0 
+== unclaimed runs after 41 s
+   ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)
+   programs 45 | do not build: 0 
+   waited for a shader (ms): - | pictures that took more than 0.7 s [at second, ms]: [[3,2802],[4,1061],[7,1972],[8,1616],[11,753],[15,2075],[21,763],[22,776],[25,1727],[27,1282],[31,1235],[33,787]] | pictures 967 in 86 s
+   text: No. 0001 Mrs Ong Three storeys, no lift. I carried it to the shipyard every noon. The top floor was always soup. Old car
+   errors: 1 warn THREE.WebGLProgram: Program Info Log: (75,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
