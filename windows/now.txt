@@ -1,4 +1,2 @@
 # name script browser games...
-w-new win.mjs chrome leftovers saywhen
-e-new win.mjs edge leftovers saywhen
-f-new win.mjs firefox leftovers saywhen
+public-w win.mjs chrome purr leftovers saywhen unclaimed

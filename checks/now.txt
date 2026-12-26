@@ -1,3 +1,4 @@
 # name script args...   (names that begin with x27- run on macOS 27)
-stage-26 safari.mjs stage leftovers purr
-x27-stage safari.mjs stage saywhen bigbye
+public-ch-1 pages.mjs chrome purr leftovers saywhen five
+public-ch-2 pages.mjs chrome the-rest teapots bigbye unclaimed
+public-ff pages.mjs firefox purr leftovers saywhen
