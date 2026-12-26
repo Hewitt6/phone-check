@@ -1,2 +1,5 @@
 # name script browser games...
-sew sew.mjs chrome
+soft-1 soft.mjs chrome five the-rest
+soft-2 soft.mjs chrome teapots bigbye
+soft-3 soft.mjs chrome purr leftovers
+soft-4 soft.mjs chrome unclaimed saywhen

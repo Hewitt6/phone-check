@@ -1,6 +1,4 @@
 # name script args...
-mac-where-1 ../windows/where.mjs chrome five teapots
-mac-where-2 ../windows/where.mjs chrome purr bigbye
-mac-where-3 ../windows/where.mjs chrome unclaimed leftovers the-rest
-mac-start-1 ../windows/start.mjs chrome five purr
-mac-start-2 ../windows/start.mjs chrome teapots bigbye
+mac-soft-1 ../windows/soft.mjs chrome five the-rest unclaimed
+mac-soft-2 ../windows/soft.mjs chrome teapots bigbye saywhen
+mac-soft-3 ../windows/soft.mjs chrome purr leftovers
