@@ -1,4 +1,8 @@
-# name script args...
-a cold.mjs new 0 purra
-b cold.mjs new 0 purrb
-c cold.mjs new 0 purrc
+# name script browser games...
+w-purr win.mjs chrome purr
+e-purr win.mjs edge purr
+f-purr win.mjs firefox purr
+cold-purr1 cold.mjs new 0 purr
+cold-purr2 cold.mjs new 0 purr
+public-1 win.mjs chrome five the-rest
+public-2 win.mjs chrome teapots leftovers

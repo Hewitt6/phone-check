@@ -1,4 +1,7 @@
 # name script args...
-a ../windows/cold.mjs new 0 purra
-b ../windows/cold.mjs new 0 purrb
-c ../windows/cold.mjs new 0 purrc
+ff-purr pages.mjs firefox purr
+ch-public pages.mjs chrome five the-rest teapots leftovers
+hasty-purr hasty.mjs purr
+stuck-purr stuck.mjs purr
+hz-purr hz.mjs purr
+cold-purr ../windows/cold.mjs new 0 purr
