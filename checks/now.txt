@@ -1,4 +1,5 @@
 # name script args...
-public-chrome-1 pages.mjs chrome five teapots saywhen leftovers
-public-chrome-2 pages.mjs chrome the-rest unclaimed purr
-public-strict strict.mjs five-slide five-tap left-slide left-tap
+hz-1 hz.mjs five saywhen
+hz-2 hz.mjs teapots leftovers
+hz-3 hz.mjs the-rest bigbye
+hz-4 hz.mjs unclaimed purr

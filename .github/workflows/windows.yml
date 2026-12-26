@@ -1,0 +1,57 @@
+name: windows
+on:
+  push:
+    branches: [main]
+    paths: ['windows/**', '.github/workflows/windows.yml']
+permissions:
+  contents: write
+concurrency:
+  group: windows
+  cancel-in-progress: true
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      jobs: ${{ steps.p.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "jobs=$(grep -v '^#' windows/now.txt | grep . | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+  check:
+    needs: list
+    runs-on: windows-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        shell: bash
+    strategy:
+      fail-fast: false
+      matrix:
+        job: ${{ fromJSON(needs.list.outputs.jobs) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm i --no-audit --no-fund --no-save --loglevel=error puppeteer-core@24.43.1
+      - run: |
+          set -- ${{ matrix.job }}; name="$1"; shift; mkdir -p "out/$name"; echo "name=$name" >> "$GITHUB_ENV"
+          node windows/win.mjs "out/$name" "$@" 2>&1 | tee "out/$name/log.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-${{ env.name }}
+          path: out
+          retention-days: 7
+  give-back:
+    needs: check
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: windows-*
+          path: out
+          merge-multiple: true
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p out; echo "$GITHUB_SHA" > out/of.txt
+          git checkout -q --orphan results-windows && git rm -rq --cached . && git add -f out && git commit -qm "windows results of ${GITHUB_SHA::7}" && git push -qf origin results-windows
