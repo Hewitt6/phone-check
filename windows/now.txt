@@ -1,5 +1,2 @@
 # name script browser games...
-start-1 start.mjs chrome five the-rest
-start-2 start.mjs chrome teapots bigbye
-start-3 start.mjs chrome saywhen leftovers
-start-4 start.mjs chrome purr unclaimed
+sew sew.mjs chrome
