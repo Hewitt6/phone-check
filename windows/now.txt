@@ -1,9 +1,13 @@
-# name browser games...
-the-rest chrome the-rest
-five chrome five
-teapots chrome teapots
-saywhen chrome saywhen
-leftovers chrome leftovers
-unclaimed chrome unclaimed
-purr chrome purr
-bigbye chrome bigbye
+# name script browser games...
+where-five where.mjs chrome five
+where-teapots where.mjs chrome teapots
+where-purr where.mjs chrome purr
+where-unclaimed where.mjs chrome unclaimed
+where-rest where.mjs chrome the-rest
+where-leftovers where.mjs chrome leftovers
+where-bigbye where.mjs chrome bigbye
+edge win.mjs edge saywhen bigbye
+firefox-1 win.mjs firefox the-rest five
+firefox-2 win.mjs firefox teapots leftovers
+firefox-3 win.mjs firefox unclaimed purr
+firefox-4 win.mjs firefox saywhen bigbye

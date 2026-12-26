@@ -33,7 +33,7 @@ jobs:
       - run: npm i --no-audit --no-fund --no-save --loglevel=error puppeteer-core@24.43.1
       - run: |
           set -- ${{ matrix.job }}; name="$1"; shift; mkdir -p "out/$name"; echo "name=$name" >> "$GITHUB_ENV"
-          node windows/win.mjs "out/$name" "$@" 2>&1 | tee "out/$name/log.txt"
+          s="$1"; shift; node "windows/$s" "out/$name" "$@" 2>&1 | tee "out/$name/log.txt"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
