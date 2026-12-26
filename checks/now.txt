@@ -1,9 +1,11 @@
 # name script args...
-m-bye-old ../windows/cold.mjs old 0 bigbye
-m-bye-new ../windows/cold.mjs new 0 bigbye
-m-left-old ../windows/cold.mjs old 0 leftovers
-m-left-new ../windows/cold.mjs new 0 leftovers
-m-tea-old ../windows/cold.mjs old 0 teapots
-m-tea-new ../windows/cold.mjs new 0 teapots
-m-purr-old ../windows/cold.mjs old 0 purr
-m-purr-new ../windows/cold.mjs new 0 purr
+m-five-old ../windows/cold.mjs old 0 five
+m-five-new ../windows/cold.mjs new 0 five
+m-rest-old ../windows/cold.mjs old 0 the-rest
+m-rest-new ../windows/cold.mjs new 0 the-rest
+m-tea-old1 ../windows/cold.mjs old 0 teapots
+m-tea-new1 ../windows/cold.mjs new 0 teapots
+m-tea-old2 ../windows/cold.mjs old 0 teapots
+m-tea-new2 ../windows/cold.mjs new 0 teapots
+m-tea-old3 ../windows/cold.mjs old 0 teapots
+m-tea-new3 ../windows/cold.mjs new 0 teapots
