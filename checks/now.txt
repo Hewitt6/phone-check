@@ -1,4 +1,5 @@
 # name script args...
-mac-soft-1 ../windows/soft.mjs chrome five the-rest unclaimed
-mac-soft-2 ../windows/soft.mjs chrome teapots bigbye saywhen
-mac-soft-3 ../windows/soft.mjs chrome purr leftovers
+mac-where-purr ../windows/where.mjs chrome purr
+mac-start-purr ../windows/start.mjs chrome purr
+purr-pages pages.mjs chrome purr
+purr-firefox pages.mjs firefox purr

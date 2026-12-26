@@ -1,5 +1,4 @@
 # name script browser games...
-soft-1 soft.mjs chrome five the-rest
-soft-2 soft.mjs chrome teapots bigbye
-soft-3 soft.mjs chrome purr leftovers
-soft-4 soft.mjs chrome unclaimed saywhen
+where-purr where.mjs chrome purr
+start-purr start.mjs chrome purr
+purr win.mjs chrome purr
