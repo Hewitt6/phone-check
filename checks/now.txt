@@ -1,4 +1,4 @@
 # name script args...
-where-purr ../windows/where.mjs chrome purr
-where-tea ../windows/where.mjs chrome teapots
-where-five ../windows/where.mjs chrome five
+a ../windows/cold.mjs new 0 purra
+b ../windows/cold.mjs new 0 purrb
+c ../windows/cold.mjs new 0 purrc

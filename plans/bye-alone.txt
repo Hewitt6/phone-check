@@ -1,0 +1,20 @@
+# BIG BYE-BYE alone on a fresh machine: sound after the first tap?
+stop
+open /bigbye/
+ready /bigbye/ 90
+wait 8
+shot bye-title
+tap 200 430
+wait 7
+shot bye-1
+tap 200 430
+wait 6
+shot bye-2
+home
+wait 4
+front
+wait 4
+tap 200 430
+wait 5
+shot bye-again
+stop

@@ -1,3 +1,4 @@
-# name script browser games...
-where-purr where.mjs chrome purr
-where-bye where.mjs chrome bigbye
+# name script args...
+a cold.mjs new 0 purra
+b cold.mjs new 0 purrb
+c cold.mjs new 0 purrc

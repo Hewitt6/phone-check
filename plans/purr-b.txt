@@ -1,0 +1,8 @@
+# PURR, way b of waiting for the shaders
+stop
+open /purrb/
+wait 40
+shot purrb-1
+wait 8
+shot purrb-2
+stop
