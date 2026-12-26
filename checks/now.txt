@@ -1,5 +1,6 @@
-# name script case...
-five-slide strict.mjs five-slide
-five-tap strict.mjs five-tap
-five-mouse strict.mjs five-mouse
-left strict.mjs left-slide left-mouse
+# name script args...
+firefox-1 pages.mjs firefox the-rest five teapots
+firefox-2 pages.mjs firefox saywhen leftovers unclaimed
+firefox-3 pages.mjs firefox purr bigbye
+chrome-1 pages.mjs chrome the-rest five teapots purr
+chrome-2 pages.mjs chrome saywhen leftovers unclaimed bigbye
