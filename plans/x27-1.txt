@@ -1,0 +1,32 @@
+# iOS 27: FIVE MORE MINUTES and DARWIN'S TEAPOTS
+stop
+open /five/
+ready /five/ 90
+wait 3
+shot n-five-title
+tap 200 440
+wait 6
+shot n-five-1
+home
+wait 4
+front
+wait 4
+tap 200 440
+wait 4
+shot n-five-again
+stop
+open /teapots/
+ready /teapots/ 90
+wait 3
+shot n-tea-title
+tap 200 392
+wait 6
+shot n-tea-1
+home
+wait 4
+front
+wait 4
+tap 200 392
+wait 4
+shot n-tea-again
+stop

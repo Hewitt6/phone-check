@@ -1,0 +1,34 @@
+# iOS 27: THE REST and UNCLAIMED
+stop
+open /the-rest/
+ready /the-rest/ 90
+wait 3
+shot n-rest-title
+tap 200 430
+wait 7
+shot n-rest-1
+home
+wait 4
+front
+wait 4
+tap 200 430
+wait 4
+shot n-rest-again
+stop
+open /unclaimed/
+ready /unclaimed/ 120
+wait 4
+shot n-unc-title
+tap 330 560
+wait 2
+tap 330 560
+wait 7
+shot n-unc-1
+home
+wait 4
+front
+wait 4
+tap 200 640
+wait 4
+shot n-unc-again
+stop

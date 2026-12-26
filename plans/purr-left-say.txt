@@ -1,0 +1,50 @@
+# iOS 26: the new builds of PURR, LEFTOVERS and SAY WHEN
+stop
+open /purr/
+ready /purr/ 120
+wait 5
+shot purr-title
+tap 308 728
+wait 7
+shot purr-1
+home
+wait 4
+front
+wait 4
+tap 200 420
+wait 4
+shot purr-again
+stop
+open /saywhen/
+ready /saywhen/ 60
+wait 3
+shot say-title
+tap 200 640
+wait 5
+shot say-1
+home
+wait 4
+front
+wait 4
+tap 200 640
+wait 4
+shot say-again
+stop
+open /leftovers/
+ready /leftovers/ 90
+wait 3
+shot left-title
+drag 90 420 320 420 300
+wait 4
+shot left-slide
+tap 350 98
+wait 3
+shot left-asked
+home
+wait 4
+front
+wait 4
+tap 200 400
+wait 4
+shot left-again
+stop

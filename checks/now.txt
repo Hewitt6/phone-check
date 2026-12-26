@@ -1,5 +1,13 @@
 # name script args...   (names that begin with x27- run on macOS 27)
-pattern-26 pattern.mjs
-x27-pattern pattern.mjs
-safari-a safari.mjs leftovers saywhen
-x27-safari-a safari.mjs leftovers saywhen
+safari-1 safari.mjs purr five
+safari-2 safari.mjs the-rest teapots
+safari-3 safari.mjs leftovers bigbye
+safari-4 safari.mjs saywhen unclaimed
+x27-safari-1 safari.mjs purr the-rest unclaimed
+x27-safari-2 safari.mjs leftovers saywhen bigbye
+ff-new pages.mjs firefox leftovers saywhen
+ch-new pages.mjs chrome leftovers saywhen
+hasty-new hasty.mjs leftovers saywhen
+early-new early.mjs leftovers saywhen
+stuck-new stuck.mjs leftovers saywhen
+hz-new hz.mjs leftovers saywhen

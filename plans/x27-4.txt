@@ -1,0 +1,36 @@
+# iOS 27: PURR and BIG BYE-BYE
+stop
+open /purr/
+ready /purr/ 120
+wait 5
+shot n-purr-title
+tap 308 728
+wait 7
+shot n-purr-1
+home
+wait 4
+front
+wait 4
+tap 200 420
+wait 4
+shot n-purr-again
+stop
+stop
+open /bigbye/
+ready /bigbye/ 90
+wait 8
+shot n-bye-title
+tap 200 430
+wait 7
+shot n-bye-1
+tap 200 430
+wait 6
+shot n-bye-2
+home
+wait 4
+front
+wait 4
+tap 200 430
+wait 5
+shot n-bye-again
+stop
