@@ -1,0 +1,31 @@
+# FIVE MORE MINUTES sideways, with enough time for a slow machine; and once more a slide first
+stop
+open /five/
+ready /five/ 90
+wait 3
+turn left
+wait 12
+shot five-wide-title
+tap 437 250
+wait 8
+shot five-wide-1
+drag 437 280 437 380 300
+wait 6
+shot five-wide-2
+turn up
+wait 10
+shot five-up
+stop
+open /five/?slide
+ready /five/ 90
+wait 3
+drag 200 420 200 690 400
+wait 5
+shot five-slide
+tap 330 98
+wait 8
+shot five-asked
+tap 330 98
+wait 3
+shot five-off
+stop

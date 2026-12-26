@@ -1,0 +1,16 @@
+# DARWIN'S TEAPOTS sideways when the first riddle is there
+stop
+open /teapots/
+ready /teapots/ 90
+wait 3
+tap 200 392
+wait 8
+tap 200 392
+wait 6
+turn left
+wait 12
+shot teapots-wide
+turn up
+wait 8
+shot teapots-up
+stop

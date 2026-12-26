@@ -1,6 +1,12 @@
 # name script args...
-hasty-1 hasty.mjs the-rest five
-hasty-2 hasty.mjs teapots saywhen
-hasty-3 hasty.mjs leftovers unclaimed
-hasty-4 hasty.mjs purr bigbye
-chrome-unclaimed pages.mjs chrome unclaimed
+stuck-1 stuck.mjs five leftovers
+stuck-2 stuck.mjs teapots saywhen the-rest
+stuck-3 stuck.mjs unclaimed purr
+hasty-1 hasty.mjs five teapots saywhen
+hasty-2 hasty.mjs leftovers unclaimed purr
+strict-1 strict.mjs five-slide five-tap five-mouse
+strict-2 strict.mjs left-slide left-mouse left-tap
+firefox-1 pages.mjs firefox five teapots saywhen
+firefox-2 pages.mjs firefox leftovers unclaimed purr
+chrome-1 pages.mjs chrome five teapots saywhen
+chrome-2 pages.mjs chrome leftovers unclaimed purr
