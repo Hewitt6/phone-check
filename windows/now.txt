@@ -1,4 +1,5 @@
 # name script browser games...
-where-five where.mjs chrome five
-five win.mjs chrome five
-bigbye win.mjs chrome bigbye
+start-1 start.mjs chrome five the-rest
+start-2 start.mjs chrome teapots bigbye
+start-3 start.mjs chrome saywhen leftovers
+start-4 start.mjs chrome purr unclaimed
