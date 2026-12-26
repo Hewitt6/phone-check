@@ -1,0 +1,35 @@
+# faster start: THE REST, LEFTOVERS, BIG BYE-BYE
+stop
+open /the-rest/
+wait 5
+shot rest-early
+ready /the-rest/ 90
+wait 4
+shot rest-title
+tap 200 430
+wait 7
+shot rest-1
+stop
+open /leftovers/
+wait 5
+shot left-early
+ready /leftovers/ 90
+wait 4
+shot left-title
+tap 350 98
+wait 5
+shot left-1
+stop
+open /bigbye/
+wait 5
+shot bye-early
+ready /bigbye/ 90
+wait 9
+shot bye-title
+tap 200 430
+wait 8
+shot bye-1
+tap 200 430
+wait 8
+shot bye-2
+stop

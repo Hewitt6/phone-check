@@ -1,16 +1,17 @@
 # name script browser games...
-five-old cold.mjs old 0 five
+w-five win.mjs chrome five
+w-rest win.mjs chrome the-rest
+w-bye win.mjs chrome bigbye
+w-left win.mjs chrome leftovers
+w-tea win.mjs chrome teapots
+w-purr win.mjs chrome purr
+e-1 win.mjs edge five the-rest teapots
+e-2 win.mjs edge bigbye leftovers purr
+f-1 win.mjs firefox five the-rest teapots
+f-2 win.mjs firefox bigbye leftovers purr
 five-new cold.mjs new 0 five
 five-new2 cold.mjs new 0 five
-rest-old cold.mjs old 0 the-rest
 rest-new cold.mjs new 0 the-rest
-rest-new2 cold.mjs new 0 the-rest
-bye-new cold.mjs new 0 bigbye
-bye-new2 cold.mjs new 0 bigbye
 left-new cold.mjs new 0 leftovers
 tea-new cold.mjs new 0 teapots
-tea-new2 cold.mjs new 0 teapots
-purr-new cold.mjs new 0 purr
-purr-new2 cold.mjs new 0 purr
-where-tea where.mjs chrome teapots
-where-purr where.mjs chrome purr
+bye-new cold.mjs new 0 bigbye

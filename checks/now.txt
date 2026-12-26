@@ -1,11 +1,13 @@
 # name script args...
-m-five-old ../windows/cold.mjs old 0 five
-m-five-new ../windows/cold.mjs new 0 five
-m-rest-old ../windows/cold.mjs old 0 the-rest
-m-rest-new ../windows/cold.mjs new 0 the-rest
-m-tea-old1 ../windows/cold.mjs old 0 teapots
-m-tea-new1 ../windows/cold.mjs new 0 teapots
-m-tea-old2 ../windows/cold.mjs old 0 teapots
-m-tea-new2 ../windows/cold.mjs new 0 teapots
-m-tea-old3 ../windows/cold.mjs old 0 teapots
-m-tea-new3 ../windows/cold.mjs new 0 teapots
+ff-1 pages.mjs firefox five the-rest teapots
+ff-2 pages.mjs firefox leftovers purr bigbye
+ch-1 pages.mjs chrome five the-rest teapots
+ch-2 pages.mjs chrome leftovers purr bigbye
+hasty-1 hasty.mjs five the-rest teapots
+hasty-2 hasty.mjs leftovers purr bigbye
+strict-1 strict.mjs five-slide five-tap five-mouse
+strict-2 strict.mjs left-slide left-tap left-mouse
+stuck-1 stuck.mjs five teapots the-rest
+stuck-2 stuck.mjs leftovers purr bigbye
+hz-1 hz.mjs five the-rest teapots
+hz-2 hz.mjs leftovers purr bigbye

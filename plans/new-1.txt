@@ -1,0 +1,32 @@
+# faster start: FIVE MORE MINUTES, DARWIN'S TEAPOTS, PURR
+stop
+open /five/
+wait 6
+shot five-early
+ready /five/ 90
+wait 4
+shot five-title
+tap 200 440
+wait 6
+shot five-1
+stop
+open /teapots/
+wait 5
+shot tea-early
+ready /teapots/ 90
+wait 5
+shot tea-title
+tap 200 392
+wait 6
+shot tea-1
+stop
+open /purr/
+wait 6
+shot purr-early
+ready /purr/ 90
+wait 9
+shot purr-title
+tap 308 728
+wait 7
+shot purr-1
+stop
