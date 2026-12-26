@@ -7,7 +7,7 @@ permissions:
   contents: write
 concurrency:
   group: windows
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   list:
     runs-on: ubuntu-latest

@@ -1,5 +1,6 @@
 # name script args...
-hz-1 hz.mjs five saywhen
-hz-2 hz.mjs teapots leftovers
-hz-3 hz.mjs the-rest bigbye
-hz-4 hz.mjs unclaimed purr
+bigbye-hasty hasty.mjs bigbye
+bigbye-stuck stuck.mjs bigbye
+bigbye-pages pages.mjs chrome bigbye
+bigbye-firefox pages.mjs firefox bigbye
+bigbye-hz hz.mjs bigbye
