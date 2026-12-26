@@ -1,0 +1,54 @@
+name: chrome
+on:
+  push:
+    branches: [main]
+    paths: ['checks/**', '.github/workflows/chrome.yml']
+permissions:
+  contents: write
+concurrency:
+  group: chrome
+  cancel-in-progress: true
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      jobs: ${{ steps.p.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "jobs=$(grep -v '^#' checks/now.txt | grep . | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+  check:
+    needs: list
+    runs-on: macos-26
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        job: ${{ fromJSON(needs.list.outputs.jobs) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm i --no-audit --no-fund --no-save --loglevel=error puppeteer-core@24.43.1
+      - run: |
+          set -- ${{ matrix.job }}; name="$1"; shift; mkdir -p "out/$name"; echo "name=$name" >> "$GITHUB_ENV"
+          node "checks/$1" "out/$name" "${@:2}" 2>&1 | tee "out/$name/log.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chrome-${{ env.name }}
+          path: out
+          retention-days: 7
+  give-back:
+    needs: check
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chrome-*
+          path: out
+          merge-multiple: true
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p out; echo "$GITHUB_SHA" > out/of.txt
+          git checkout -q --orphan results-chrome && git rm -rq --cached . && git add -f out && git commit -qm "chrome results of ${GITHUB_SHA::7}" && git push -qf origin results-chrome

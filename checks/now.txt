@@ -1,0 +1,5 @@
+# name script case...
+five-slide strict.mjs five-slide
+five-tap strict.mjs five-tap
+five-mouse strict.mjs five-mouse
+left strict.mjs left-slide left-mouse
