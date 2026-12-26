@@ -1,4 +1,13 @@
 # name script browser games...
-where-purr where.mjs chrome purr
-start-purr start.mjs chrome purr
-purr win.mjs chrome purr
+bye-old cold.mjs old 0 bigbye
+bye-new cold.mjs new 0 bigbye
+bye-new2 cold.mjs new 0 bigbye
+left-old cold.mjs old 0 leftovers
+left-new cold.mjs new 0 leftovers
+left-new-cpu cold.mjs new 1 leftovers
+tea-old cold.mjs old 0 teapots
+tea-new cold.mjs new 0 teapots
+tea-new-cpu cold.mjs new 1 teapots
+purr-old cold.mjs old 0 purr
+purr-new cold.mjs new 0 purr
+purr-new-cpu cold.mjs new 1 purr

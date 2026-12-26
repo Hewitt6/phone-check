@@ -1,5 +1,9 @@
 # name script args...
-mac-where-purr ../windows/where.mjs chrome purr
-mac-start-purr ../windows/start.mjs chrome purr
-purr-pages pages.mjs chrome purr
-purr-firefox pages.mjs firefox purr
+m-bye-old ../windows/cold.mjs old 0 bigbye
+m-bye-new ../windows/cold.mjs new 0 bigbye
+m-left-old ../windows/cold.mjs old 0 leftovers
+m-left-new ../windows/cold.mjs new 0 leftovers
+m-tea-old ../windows/cold.mjs old 0 teapots
+m-tea-new ../windows/cold.mjs new 0 teapots
+m-purr-old ../windows/cold.mjs old 0 purr
+m-purr-new ../windows/cold.mjs new 0 purr
