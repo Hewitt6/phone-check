@@ -1,5 +1,6 @@
 # name script args...
-steady-1 steady.mjs bigbye five
-steady-2 steady.mjs teapots leftovers
-steady-3 steady.mjs the-rest saywhen
-steady-4 steady.mjs unclaimed purr
+mac-where-1 ../windows/where.mjs chrome five teapots
+mac-where-2 ../windows/where.mjs chrome purr bigbye
+mac-where-3 ../windows/where.mjs chrome unclaimed leftovers the-rest
+mac-start-1 ../windows/start.mjs chrome five purr
+mac-start-2 ../windows/start.mjs chrome teapots bigbye
