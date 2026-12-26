@@ -1,0 +1,49 @@
+# the public pages of THE REST, UNCLAIMED and PURR
+stop
+open /the-rest/
+ready /the-rest/ 90
+wait 3
+shot rest-title
+tap 200 430
+wait 7
+shot rest-1
+home
+wait 4
+front
+wait 4
+tap 200 430
+wait 4
+shot rest-again
+stop
+open /unclaimed/
+ready /unclaimed/ 120
+wait 4
+shot unc-title
+tap 330 560
+wait 2
+tap 330 560
+wait 7
+shot unc-1
+home
+wait 4
+front
+wait 4
+tap 200 640
+wait 4
+shot unc-again
+stop
+open /purr/
+ready /purr/ 120
+wait 5
+shot purr-title
+tap 308 728
+wait 7
+shot purr-1
+home
+wait 4
+front
+wait 4
+tap 200 420
+wait 4
+shot purr-again
+stop

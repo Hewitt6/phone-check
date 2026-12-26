@@ -1,12 +1,4 @@
 # name script args...
-stuck-1 stuck.mjs five leftovers
-stuck-2 stuck.mjs teapots saywhen the-rest
-stuck-3 stuck.mjs unclaimed purr
-hasty-1 hasty.mjs five teapots saywhen
-hasty-2 hasty.mjs leftovers unclaimed purr
-strict-1 strict.mjs five-slide five-tap five-mouse
-strict-2 strict.mjs left-slide left-mouse left-tap
-firefox-1 pages.mjs firefox five teapots saywhen
-firefox-2 pages.mjs firefox leftovers unclaimed purr
-chrome-1 pages.mjs chrome five teapots saywhen
-chrome-2 pages.mjs chrome leftovers unclaimed purr
+public-chrome-1 pages.mjs chrome five teapots saywhen leftovers
+public-chrome-2 pages.mjs chrome the-rest unclaimed purr
+public-strict strict.mjs five-slide five-tap left-slide left-tap

@@ -1,0 +1,32 @@
+# the public pages of FIVE MORE MINUTES and DARWIN'S TEAPOTS
+stop
+open /five/
+ready /five/ 90
+wait 3
+shot five-title
+tap 200 440
+wait 6
+shot five-1
+home
+wait 4
+front
+wait 4
+tap 200 440
+wait 4
+shot five-again
+stop
+open /teapots/
+ready /teapots/ 90
+wait 3
+shot tea-title
+tap 200 392
+wait 6
+shot tea-1
+home
+wait 4
+front
+wait 4
+tap 200 392
+wait 4
+shot tea-again
+stop
