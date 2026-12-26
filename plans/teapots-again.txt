@@ -1,0 +1,25 @@
+# the same with DARWIN'S TEAPOTS, to see whether the machine or the game is slow
+stop
+open /teapots/?one
+ready /teapots/ 60
+wait 3
+shot teapots-one
+tap 200 392
+wait 4
+shot teapots-one-tapped
+open /teapots/?two
+ready /teapots/ 60
+wait 3
+shot teapots-two
+tap 200 392
+wait 4
+shot teapots-two-tapped
+stop
+open /teapots/?three
+ready /teapots/ 60
+wait 3
+shot teapots-three
+tap 200 392
+wait 4
+shot teapots-three-tapped
+stop

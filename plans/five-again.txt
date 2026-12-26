@@ -1,0 +1,32 @@
+# FIVE MORE MINUTES opened three times: once more while the first one is still open, then after Safari was closed. The last time the first touch is a slide
+stop
+open /five/?one
+ready /five/ 60
+wait 3
+shot five-one
+tap 200 440
+wait 4
+shot five-one-tapped
+open /five/?two
+ready /five/ 60
+wait 3
+shot five-two
+tap 200 440
+wait 4
+shot five-two-tapped
+stop
+open /five/?three
+ready /five/ 60
+wait 3
+shot five-three
+drag 200 420 200 690 400
+wait 4
+shot five-three-slide
+tap 330 98
+wait 4
+shot five-three-asked
+turn left
+wait 4
+shot five-three-wide
+turn up
+stop
